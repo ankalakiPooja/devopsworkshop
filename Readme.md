@@ -1,1 +1,1 @@
-# this is readme file we are doing devops workshop
+# this is the devops workshop
